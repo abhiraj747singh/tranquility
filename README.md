@@ -2,7 +2,7 @@
 
 Fly a heavy-lift two-stage rocket from the launch pad to a stable orbit, all in a single HTML file.
 
-**[▶ Live demo](https://YOUR-USERNAME.github.io/tranquility-rocket-launch-simulator/)**
+**[▶ Live demo](https://abhiraj747singh.github.io/tranquility-rocket-launch-simulator/)**
 
 ## Features
 
@@ -41,7 +41,3 @@ Reach an orbit with a periapsis above **120 km**.
 ## Tech
 
 Three.js · WebGL · vanilla JavaScript
-
-## License
-
-MIT
